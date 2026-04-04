@@ -1,1 +1,4 @@
-# Agentiq-Academy
+node_modules/
+.env
+*.log
+.DS_Store
